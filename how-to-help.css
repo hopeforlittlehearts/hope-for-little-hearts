@@ -1,0 +1,527 @@
+
+/* GENERAL SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+:root {
+    --blue: #1769aa;
+    --dark-blue: #103c65;
+    --light-blue: #eaf5ff;
+    --white: #ffffff;
+    --text: #444444;
+    --green: #20b86a;
+}
+
+body {
+    background: white;
+    color: var(--text);
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+/* HEADER */
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 7%;
+    background: white;
+    box-shadow: 0 2px 15px rgba(0,0,0,0.06);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: var(--blue);
+}
+
+.logo > i {
+    font-size: 35px;
+}
+
+.logo h2 {
+    font-size: 17px;
+    line-height: 1.3;
+}
+
+.logo span {
+    font-size: 9px;
+    letter-spacing: 1px;
+    color: #777;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    gap: 23px;
+}
+
+.navbar a {
+    color: #444;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.navbar a:hover,
+.navbar a.active {
+    color: var(--blue);
+}
+
+.donate-btn {
+    background: var(--blue);
+    color: white;
+    padding: 12px 20px;
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.menu-btn {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 24px;
+    color: var(--blue);
+    cursor: pointer;
+}
+
+
+/* PAGE BANNER */
+
+.page-banner {
+    background: linear-gradient(
+        rgba(16,60,101,0.86),
+        rgba(16,60,101,0.86)
+    ),
+    url("https://images.unsplash.com/photo-1516627145497-ae6968895b74?auto=format&fit=crop&w=1500&q=85");
+
+    background-size: cover;
+    background-position: center;
+
+    padding: 90px 7%;
+    text-align: center;
+    color: white;
+}
+
+.banner-content {
+    max-width: 750px;
+    margin: auto;
+}
+
+.banner-content > span {
+    color: #a9d9ff;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.banner-content h1 {
+    font-size: 45px;
+    margin: 12px 0;
+}
+
+.banner-content p {
+    color: #e0edf7;
+    font-size: 15px;
+}
+
+.breadcrumb {
+    margin-top: 25px;
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    font-size: 13px;
+}
+
+.breadcrumb a {
+    color: #9bd2ff;
+}
+
+
+/* INTRODUCTION */
+
+.help-intro {
+    display: flex;
+    align-items: center;
+    gap: 55px;
+    padding: 85px 7%;
+}
+
+.intro-image,
+.intro-text {
+    flex: 1;
+}
+
+.intro-image img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.section-label {
+    color: var(--blue);
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.intro-text h2 {
+    color: var(--dark-blue);
+    font-size: 35px;
+    line-height: 1.25;
+    margin: 15px 0;
+}
+
+.intro-text p {
+    color: #666;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.primary-btn {
+    display: inline-block;
+    background: var(--blue);
+    color: white;
+    padding: 14px 22px;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 13px;
+    margin-top: 12px;
+}
+
+.primary-btn:hover {
+    background: var(--dark-blue);
+}
+
+
+/* WAYS TO HELP */
+
+.ways-section {
+    padding: 85px 7%;
+    background: var(--light-blue);
+}
+
+.section-title {
+    text-align: center;
+    max-width: 650px;
+    margin: 0 auto 45px;
+}
+
+.section-title span {
+    color: var(--blue);
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.section-title h2 {
+    color: var(--dark-blue);
+    font-size: 35px;
+    margin: 12px 0;
+}
+
+.section-title p {
+    color: #666;
+    font-size: 14px;
+}
+
+.ways-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.way-card {
+    background: white;
+    padding: 30px 22px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.way-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.way-icon {
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--light-blue);
+    color: var(--blue);
+    border-radius: 50%;
+    font-size: 25px;
+    margin-bottom: 18px;
+}
+
+.way-card h3 {
+    color: var(--dark-blue);
+    margin-bottom: 12px;
+    font-size: 18px;
+}
+
+.way-card p {
+    color: #666;
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+.way-card a {
+    color: var(--blue);
+    font-weight: bold;
+    font-size: 12px;
+}
+
+.way-card a:hover {
+    color: var(--dark-blue);
+}
+
+
+/* WHY SUPPORT MATTERS */
+
+.why-section {
+    display: flex;
+    align-items: center;
+    gap: 55px;
+    padding: 85px 7%;
+}
+
+.why-content,
+.why-image {
+    flex: 1;
+}
+
+.why-content > span {
+    color: var(--blue);
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.why-content h2 {
+    color: var(--dark-blue);
+    font-size: 35px;
+    line-height: 1.25;
+    margin: 15px 0;
+}
+
+.why-content p {
+    color: #666;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.why-image img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+
+/* FINAL CTA */
+
+.help-cta {
+    padding: 75px 7%;
+    background: var(--dark-blue);
+    text-align: center;
+    color: white;
+}
+
+.help-cta h2 {
+    font-size: 36px;
+}
+
+.help-cta p {
+    color: #d9e8f5;
+    margin: 15px 0 25px;
+    font-size: 14px;
+}
+
+.cta-btn {
+    display: inline-block;
+    background: var(--green);
+    color: white;
+    padding: 14px 24px;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.cta-btn:hover {
+    background: #159653;
+}
+
+
+/* FOOTER */
+
+.footer {
+    background: #092b49;
+    padding: 45px 7% 20px;
+    color: white;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    margin-bottom: 35px;
+}
+
+.footer-content h2 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.footer-content p {
+    color: #c5d6e5;
+    max-width: 350px;
+    font-size: 13px;
+}
+
+.footer-links {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.footer-links a {
+    color: white;
+    font-size: 13px;
+}
+
+.copyright {
+    border-top: 1px solid #34536e;
+    padding-top: 20px;
+    text-align: center;
+    color: #b9cbd9;
+    font-size: 12px;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 1050px) {
+
+    .navbar {
+        gap: 12px;
+    }
+
+    .navbar a {
+        font-size: 11px;
+    }
+
+    .ways-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 850px) {
+
+    .header {
+        flex-wrap: wrap;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    .navbar {
+        display: none;
+        flex-direction: column;
+        align-items: flex-start;
+        width: 100%;
+        padding: 20px 0;
+    }
+
+    .navbar.show {
+        display: flex;
+    }
+
+    .help-intro,
+    .why-section {
+        flex-direction: column;
+    }
+
+    .intro-image,
+    .intro-text,
+    .why-content,
+    .why-image {
+        width: 100%;
+    }
+
+}
+
+@media (max-width: 550px) {
+
+    .header {
+        padding: 15px 5%;
+    }
+
+    .logo h2 {
+        font-size: 12px;
+    }
+
+    .logo span {
+        font-size: 8px;
+    }
+
+    .donate-btn {
+        padding: 10px 12px;
+        font-size: 11px;
+    }
+
+    .banner-content h1 {
+        font-size: 32px;
+    }
+
+    .help-intro,
+    .why-section {
+        padding: 55px 6%;
+    }
+
+    .intro-image img,
+    .why-image img {
+        height: 280px;
+    }
+
+    .intro-text h2,
+    .why-content h2 {
+        font-size: 28px;
+    }
+
+    .section-title h2 {
+        font-size: 28px;
+    }
+
+    .ways-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .help-cta h2 {
+        font-size: 28px;
+    }
+
+    .footer-content {
+        flex-direction: column;
+    }
+
+}

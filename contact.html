@@ -1,0 +1,462 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact Us | Hope For Little Hearts</title>
+
+    <link rel="stylesheet" href="contact.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <script src="contact.js" defer></script>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header class="header">
+
+        <a href="index.html" class="logo">
+
+            <i class="fa-solid fa-heart-pulse"></i>
+
+            <div>
+                <h2>HOPE FOR LITTLE HEARTS</h2>
+                <span>CHILDREN'S CANCER FOUNDATION</span>
+            </div>
+
+        </a>
+
+        <nav class="navbar" id="navbar">
+
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="children.html">Our Children</a>
+            <a href="awareness.html">Cancer Awareness</a>
+            <a href="how-to-help.html">How to Help</a>
+            <a href="contact.html" class="active">Contact</a>
+
+        </nav>
+
+        <a href="donate.html" class="donate-btn">
+            Donate Now <i class="fa-solid fa-heart"></i>
+        </a>
+
+        <button class="menu-btn" id="menu-btn"
+        aria-label="Toggle navigation">
+
+            <i class="fa-solid fa-bars"></i>
+
+        </button>
+
+    </header>
+
+
+    <!-- CONTACT BANNER -->
+
+    <section class="contact-banner">
+
+        <div class="banner-content">
+
+            <span>WE WOULD LOVE TO HEAR FROM YOU</span>
+
+            <h1>Let's Start A Conversation.</h1>
+
+            <p>
+                Have a question, suggestion or want to learn
+                more about our project? Send us a message.
+            </p>
+
+            <div class="breadcrumb">
+
+                <a href="index.html">Home</a>
+
+                <i class="fa-solid fa-angle-right"></i>
+
+                <span>Contact Us</span>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT INTRO -->
+
+    <section class="contact-intro">
+
+        <span class="section-label">GET IN TOUCH</span>
+
+        <h2>How Can We Help You?</h2>
+
+        <p>
+            Use the contact options below to ask questions
+            or request information about this project.
+        </p>
+
+    </section>
+
+
+    <!-- CONTACT CARDS -->
+
+    <section class="contact-cards">
+
+        <!-- EMAIL -->
+
+        <a href="mailto:your-email@example.com"
+        class="contact-card"
+        id="emailContactLink">
+
+            <div class="contact-icon">
+                <i class="fa-solid fa-envelope"></i>
+            </div>
+
+            <h3>Email Us</h3>
+
+            <p>
+                Send us an enquiry through email.
+            </p>
+
+            <span>Send us an email <i class="fa-solid fa-arrow-right"></i></span>
+
+        </a>
+
+
+        <!-- WHATSAPP -->
+
+        <a href="#"
+        class="contact-card"
+        id="whatsappContactLink">
+
+            <div class="contact-icon">
+                <i class="fa-brands fa-whatsapp"></i>
+            </div>
+
+            <h3>WhatsApp</h3>
+
+            <p>
+                Contact us through WhatsApp.
+            </p>
+
+            <span>Chat with us <i class="fa-solid fa-arrow-right"></i></span>
+
+        </a>
+
+
+        <!-- LOCATION -->
+
+        <a href="https://www.google.com/maps/search/?api=1&query=800+E+Carpenter+St+Springfield+Illinois+62769+USA"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="contact-card">
+
+            <div class="contact-icon">
+                <i class="fa-solid fa-location-dot"></i>
+            </div>
+
+            <h3>Hospital Location</h3>
+
+            <p>
+                View the selected St. John's Hospital location
+                in Springfield, Illinois.
+            </p>
+
+            <span>Open Google Maps <i class="fa-solid fa-arrow-right"></i></span>
+
+        </a>
+
+    </section>
+
+
+    <!-- CONTACT FORM -->
+
+    <section class="contact-section">
+
+        <div class="contact-image">
+
+            <img
+            src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?auto=format&fit=crop&w=1000&q=85"
+            alt="Healthcare professional">
+
+            <div class="image-message">
+
+                <i class="fa-solid fa-heart"></i>
+
+                <h3>Your Voice Matters.</h3>
+
+                <p>
+                    Every question and suggestion
+                    deserves to be heard.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="form-container">
+
+            <span class="section-label">SEND US A MESSAGE</span>
+
+            <h2>Write To Us</h2>
+
+            <p>
+                Fill in the details below to prepare your message.
+            </p>
+
+
+            <form id="contactForm">
+
+                <div class="form-row">
+
+                    <div class="form-group">
+
+                        <label for="fullName">Full Name</label>
+
+                        <input
+                        type="text"
+                        id="fullName"
+                        placeholder="Enter your full name"
+                        required>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="email">Email Address</label>
+
+                        <input
+                        type="email"
+                        id="email"
+                        placeholder="Enter your email"
+                        required>
+
+                    </div>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="subject">Subject</label>
+
+                    <input
+                    type="text"
+                    id="subject"
+                    placeholder="What is your message about?"
+                    required>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="message">Your Message</label>
+
+                    <textarea
+                    id="message"
+                    rows="6"
+                    placeholder="Write your message here..."
+                    required></textarea>
+
+                </div>
+
+
+                <button type="submit" class="submit-btn">
+
+                    Send Message
+                    <i class="fa-solid fa-paper-plane"></i>
+
+                </button>
+
+                <p class="form-note" id="formNote"></p>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+    <!-- FAQ -->
+
+    <section class="faq-section">
+
+        <div class="faq-heading">
+
+            <span>NEED MORE INFORMATION?</span>
+
+            <h2>Frequently Asked Questions</h2>
+
+        </div>
+
+
+        <div class="faq-container">
+
+            <div class="faq-item">
+
+                <button class="faq-question">
+
+                    How can I support children facing cancer?
+
+                    <i class="fa-solid fa-plus"></i>
+
+                </button>
+
+                <div class="faq-answer">
+
+                    <p>
+                        You can learn about verified charitable
+                        organizations, share reliable information,
+                        volunteer where opportunities are available
+                        and support legitimate initiatives.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="faq-item">
+
+                <button class="faq-question">
+
+                    How can I make a donation?
+
+                    <i class="fa-solid fa-plus"></i>
+
+                </button>
+
+                <div class="faq-answer">
+
+                    <p>
+                        Visit our donation information page.
+                        Confirm the official receiving organization
+                        and its verified donation instructions
+                        before sending any money.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="faq-item">
+
+                <button class="faq-question">
+
+                    Can I volunteer?
+
+                    <i class="fa-solid fa-plus"></i>
+
+                </button>
+
+                <div class="faq-answer">
+
+                    <p>
+                        Volunteer opportunities should be confirmed
+                        directly with an authorized organization.
+                        Visit the How to Help page to learn more.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="faq-item">
+
+                <button class="faq-question">
+
+                    Is this a real registered foundation?
+
+                    <i class="fa-solid fa-plus"></i>
+
+                </button>
+
+                <div class="faq-answer">
+
+                    <p>
+                        This website is currently a project
+                        demonstration. It does not represent a
+                        verified registered charity or hospital.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FINAL CTA -->
+
+    <section class="contact-cta">
+
+        <h2>Thank You For Reaching Out.</h2>
+
+        <p>
+            Your interest in helping children and families
+            facing cancer is appreciated.
+        </p>
+
+        <a href="how-to-help.html">
+            Discover How To Help
+            <i class="fa-solid fa-arrow-right"></i>
+        </a>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <div class="footer-content">
+
+            <div>
+
+                <h2>HOPE FOR LITTLE HEARTS</h2>
+
+                <p>
+                    Every child deserves care, compassion and hope.
+                </p>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="donate.html">Donate</a>
+                <a href="how-to-help.html">How to Help</a>
+
+            </div>
+
+        </div>
+
+
+        <div class="copyright">
+
+            &copy; <span id="year"></span>
+            Hope For Little Hearts.
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>
+

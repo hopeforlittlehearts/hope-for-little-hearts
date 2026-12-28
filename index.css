@@ -1,0 +1,563 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --blue: #1769aa;
+    --dark-blue: #103c65;
+    --light-blue: #eaf5ff;
+    --white: #ffffff;
+    --text: #444444;
+    --green: #20b86a;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: var(--text);
+    line-height: 1.6;
+    background: white;
+}
+
+
+/* HEADER */
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 7%;
+    min-height: 85px;
+    background: white;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    color: var(--dark-blue);
+}
+
+.logo > i {
+    font-size: 30px;
+    color: var(--green);
+}
+
+.logo h2 {
+    font-size: 18px;
+    font-weight: 800;
+}
+
+.logo span {
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    color: var(--blue);
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #333;
+    font-size: 13px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.navbar a:hover,
+.navbar a.active {
+    color: var(--blue);
+}
+
+.donate-btn {
+    text-decoration: none;
+    color: white;
+    background: var(--green);
+    padding: 12px 18px;
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.donate-btn:hover {
+    background: #159653;
+}
+
+.menu-btn {
+    display: none;
+    border: none;
+    background: transparent;
+    color: var(--dark-blue);
+    font-size: 25px;
+    cursor: pointer;
+}
+
+
+/* HERO SECTION */
+
+.hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 50px;
+    padding: 75px 7%;
+    background: var(--light-blue);
+    overflow: hidden;
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.hero-tag {
+    display: inline-block;
+    background: white;
+    color: var(--blue);
+    padding: 9px 15px;
+    border-radius: 30px;
+    font-size: 11px;
+    font-weight: bold;
+    margin-bottom: 22px;
+}
+
+.hero h1 {
+    color: var(--dark-blue);
+    font-size: 49px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    display: block;
+    color: var(--blue);
+}
+
+.hero-content > p {
+    font-size: 15px;
+    margin-bottom: 28px;
+    max-width: 500px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.primary-btn,
+.secondary-btn {
+    display: inline-block;
+    text-decoration: none;
+    padding: 14px 22px;
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.primary-btn {
+    background: var(--green);
+    color: white;
+}
+
+.primary-btn:hover {
+    background: #159653;
+    transform: translateY(-3px);
+}
+
+.secondary-btn {
+    background: white;
+    color: var(--dark-blue);
+    border: 1px solid #dce7f0;
+}
+
+.secondary-btn:hover {
+    background: var(--blue);
+    color: white;
+}
+
+.hero-image {
+    position: relative;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 430px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.image-message {
+    position: absolute;
+    bottom: 20px;
+    left: -25px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background: white;
+    padding: 17px 22px;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+.image-message > i {
+    font-size: 30px;
+    color: var(--green);
+}
+
+.image-message h3 {
+    color: var(--dark-blue);
+    font-size: 16px;
+}
+
+.image-message p {
+    font-size: 12px;
+}
+
+
+/* MISSION SECTION */
+
+.mission {
+    padding: 85px 7%;
+    text-align: center;
+}
+
+.section-heading {
+    max-width: 700px;
+    margin: 0 auto 45px;
+}
+
+.section-heading > span {
+    color: var(--green);
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.section-heading h2 {
+    color: var(--dark-blue);
+    font-size: 34px;
+    margin: 10px 0;
+}
+
+.section-heading p {
+    font-size: 14px;
+}
+
+.mission-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.mission-card {
+    display: block;
+    background: white;
+    padding: 40px 25px;
+    border-radius: 12px;
+    border: 1px solid #e5edf4;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.04);
+    text-decoration: none;
+    color: inherit;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.mission-card:hover {
+    transform: translateY(-8px);
+    border-color: var(--blue);
+    box-shadow: 0 12px 25px rgba(23,105,170,0.12);
+}
+
+.mission-card > i {
+    font-size: 38px;
+    color: var(--blue);
+    margin-bottom: 20px;
+}
+
+.mission-card h3 {
+    color: var(--dark-blue);
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.mission-card p {
+    font-size: 14px;
+}
+
+.mission-card .card-link {
+    display: inline-block;
+    margin-top: 18px;
+    color: var(--blue);
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.card-link i {
+    margin-left: 5px;
+    transition: 0.3s;
+}
+
+.mission-card:hover .card-link i {
+    transform: translateX(5px);
+}
+
+
+/* CALL TO ACTION */
+
+.cta {
+    background:
+        linear-gradient(rgba(10,50,80,0.85), rgba(10,50,80,0.85)),
+        url("https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&w=1500&q=85");
+
+    background-size: cover;
+    background-position: center;
+    padding: 85px 20px;
+    text-align: center;
+    color: white;
+}
+
+.cta-content {
+    max-width: 700px;
+    margin: auto;
+}
+
+.cta h2 {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.cta p {
+    margin-bottom: 25px;
+    font-size: 15px;
+}
+
+
+/* FOOTER */
+
+.footer {
+    background: #092c49;
+    color: white;
+    padding: 45px 7% 15px;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    padding-bottom: 30px;
+}
+
+.footer-content h2 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.footer-content p {
+    font-size: 13px;
+    color: #d2e0eb;
+    max-width: 350px;
+}
+
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.footer-links a {
+    color: #d2e0eb;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.footer-links a:hover {
+    color: white;
+}
+
+.copyright {
+    border-top: 1px solid rgba(255,255,255,0.2);
+    text-align: center;
+    padding-top: 15px;
+    font-size: 12px;
+    color: #d2e0eb;
+}
+
+
+/* TABLET */
+
+@media (max-width: 1000px) {
+
+    .header {
+        padding: 15px 4%;
+    }
+
+    .navbar {
+        gap: 12px;
+    }
+
+    .navbar a {
+        font-size: 11px;
+    }
+
+    .hero {
+        gap: 30px;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+    }
+
+}
+
+
+/* MOBILE */
+
+@media (max-width: 850px) {
+
+    .header {
+        min-height: 75px;
+    }
+
+    .navbar {
+        position: absolute;
+        top: 75px;
+        left: -100%;
+        width: 100%;
+        background: white;
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        padding: 15px 7%;
+        box-shadow: 0 8px 15px rgba(0,0,0,0.08);
+        transition: 0.3s;
+    }
+
+    .navbar.show {
+        left: 0;
+    }
+
+    .navbar a {
+        padding: 13px 0;
+        border-bottom: 1px solid #eee;
+        font-size: 14px;
+    }
+
+    .donate-btn {
+        margin-left: auto;
+        margin-right: 18px;
+        padding: 10px 13px;
+        font-size: 11px;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        padding: 55px 7%;
+    }
+
+    .hero-content {
+        max-width: 100%;
+    }
+
+    .hero-image img {
+        height: 350px;
+    }
+
+    .image-message {
+        left: 10px;
+    }
+
+    .mission-cards {
+        grid-template-columns: 1fr 1fr;
+    }
+
+}
+
+
+/* SMALL PHONES */
+
+@media (max-width: 550px) {
+
+    .logo h2 {
+        font-size: 13px;
+    }
+
+    .logo span {
+        font-size: 8px;
+    }
+
+    .logo > i {
+        font-size: 24px;
+    }
+
+    .donate-btn {
+        padding: 9px 10px;
+        font-size: 10px;
+    }
+
+    .hero {
+        padding: 45px 6%;
+    }
+
+    .hero h1 {
+        font-size: 35px;
+    }
+
+    .hero-content > p {
+        font-size: 14px;
+    }
+
+    .hero-image img {
+        height: 280px;
+    }
+
+    .image-message {
+        bottom: 12px;
+        padding: 12px;
+    }
+
+    .image-message h3 {
+        font-size: 13px;
+    }
+
+    .mission {
+        padding: 60px 6%;
+    }
+
+    .section-heading h2 {
+        font-size: 27px;
+    }
+
+    .mission-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .mission-card {
+        padding: 30px 20px;
+    }
+
+    .cta h2 {
+        font-size: 27px;
+    }
+
+    .footer-content {
+        flex-direction: column;
+    }
+
+}
